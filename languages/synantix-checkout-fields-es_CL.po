@@ -1,0 +1,1016 @@
+# Spanish (Chile) translation for Synantix Checkout Fields for WooCommerce.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Synantix Checkout Fields for WooCommerce package.
+# Synantix Labs, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Synantix Checkout Fields for WooCommerce 1.0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-18 23:48-0300\n"
+"PO-Revision-Date: 2026-12-19 12:00-0300\n"
+"Last-Translator: Synantix Labs\n"
+"Language-Team: Synantix Labs\n"
+"Language: es_CL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. translators: 1: plugin name, 2: WooCommerce
+#: synantix-checkout-fields/synantix-checkout-fields.php:48
+#, php-format
+msgid "%1$s requires %2$s to be installed and active."
+msgstr "%1$s requiere que %2$s esté instalado y activo."
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:20
+msgid "Short text"
+msgstr "Texto corto"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:28
+msgid "Text area"
+msgstr "Área de texto"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:36
+msgid "Number"
+msgstr "Número"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:44
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:52
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:134
+msgid "Phone"
+msgstr "Teléfono"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:60
+msgid "Dropdown list"
+msgstr "Lista desplegable"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:68
+msgid "Radio buttons"
+msgstr "Botones de opción"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:76
+msgid "Checkbox"
+msgstr "Casilla de verificación"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:84
+msgid "Hidden field"
+msgstr "Campo oculto"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:92
+msgid "Heading / Divider"
+msgstr "Título / Separador"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:100
+msgid "HTML info block"
+msgstr "Bloque de información HTML"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:108
+msgid "Country (WooCommerce)"
+msgstr "País (WooCommerce)"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:117
+msgid "State / Region (WooCommerce)"
+msgstr "Región / Estado (WooCommerce)"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:126
+msgid "Dynamic city selector (WooCommerce / shipping)"
+msgstr "Selector dinámico de comuna (WooCommerce / envío)"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:138
+msgid "Chilean RUT (Modulo 11)"
+msgstr "RUT chileno (Módulo 11)"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:146
+msgid "Date picker"
+msgstr "Selector de fecha"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:154
+msgid "Time picker"
+msgstr "Selector de hora"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:162
+msgid "Multi-select"
+msgstr "Selección múltiple"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:170
+msgid "File upload"
+msgstr "Subida de archivo"
+
+#: synantix-checkout-fields/includes/class-ccwc-field-registry.php:178
+msgid "Color picker"
+msgstr "Selector de color"
+
+#: synantix-checkout-fields/includes/class-ccwc-order-display.php:47
+msgid "View attached file"
+msgstr "Ver archivo adjunto"
+
+#: synantix-checkout-fields/includes/class-ccwc-order-display.php:77
+msgid "Additional fields (Checkout Fields)"
+msgstr "Campos adicionales (Checkout Fields)"
+
+#: synantix-checkout-fields/includes/class-ccwc-order-display.php:129
+msgid "Additional order information"
+msgstr "Información adicional del pedido"
+
+#. translators: %s: Field label
+#: synantix-checkout-fields/includes/class-ccwc-checkout-engine.php:398
+#, php-format
+msgid "%s is a required field."
+msgstr "%s es un campo obligatorio."
+
+#. translators: %s: Field label
+#: synantix-checkout-fields/includes/class-ccwc-checkout-engine.php:441
+#, php-format
+msgid "%s has an invalid selection."
+msgstr "%s tiene una selección no válida."
+
+#. translators: %s: Field label
+#: synantix-checkout-fields/includes/class-ccwc-checkout-engine.php:455
+#, php-format
+msgid "%s must be a valid email address."
+msgstr "%s debe ser un correo electrónico válido."
+
+#. translators: %s: Field label
+#: synantix-checkout-fields/includes/class-ccwc-checkout-engine.php:468
+#, php-format
+msgid "%s must be a number."
+msgstr "%s debe ser un número."
+
+#. translators: 1: Field label, 2: Minimum value
+#: synantix-checkout-fields/includes/class-ccwc-checkout-engine.php:483
+#, php-format
+msgid "%1$s must be greater than or equal to %2$s."
+msgstr "%1$s debe ser mayor o igual a %2$s."
+
+#. translators: 1: Field label, 2: Maximum value
+#: synantix-checkout-fields/includes/class-ccwc-checkout-engine.php:494
+#, php-format
+msgid "%1$s must be less than or equal to %2$s."
+msgstr "%1$s debe ser menor o igual a %2$s."
+
+#: synantix-checkout-fields/includes/class-ccwc-checkout-engine.php:680
+msgid "Yes"
+msgstr "Sí"
+
+#: synantix-checkout-fields/includes/class-ccwc-checkout-engine.php:680
+msgid "No"
+msgstr "No"
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:39
+msgid "Synantix Checkout Fields for WooCommerce"
+msgstr "Synantix Checkout Fields for WooCommerce"
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:40
+msgid "Checkout Fields"
+msgstr "Checkout Fields"
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:67
+msgid "Settings"
+msgstr "Ajustes"
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:117
+msgid "Billing"
+msgstr "Facturación"
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:123
+msgid "Shipping"
+msgstr "Envío"
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:129
+msgid "Notes & Extras"
+msgstr "Notas y extras"
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:167
+msgid "You do not have permission to access Synantix Checkout Fields for WooCommerce."
+msgstr "No tienes permisos para acceder a Synantix Checkout Fields for WooCommerce."
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:174
+msgid "Loading Synantix Checkout Fields for WooCommerce…"
+msgstr "Cargando Synantix Checkout Fields for WooCommerce…"
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:188
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:217
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:250
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:279
+msgid "You do not have permission to do this."
+msgstr "No tienes permisos para hacer esto."
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:196
+msgid "Invalid JSON format."
+msgstr "Formato JSON no válido."
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:205
+msgid "Settings saved successfully."
+msgstr "Ajustes guardados correctamente."
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:230
+msgid "This section has no default values to restore."
+msgstr "Esta sección no tiene valores predeterminados que restaurar."
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:238
+msgid "Default values restored."
+msgstr "Valores predeterminados restaurados."
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:258
+msgid ""
+"The imported file is not a valid Synantix Checkout Fields for WooCommerce "
+"configuration."
+msgstr "El archivo importado no es una configuración válida de Synantix Checkout Fields for WooCommerce."
+
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:267
+msgid "Settings imported successfully."
+msgstr "Ajustes importados correctamente."
+
+#. translators: 1: Added fields count, 2: Updated system types count
+#: synantix-checkout-fields/includes/class-ccwc-admin.php:293
+#, php-format
+msgid ""
+"Synced with WooCommerce and active plugins (%1$d new, %2$d types updated)."
+msgstr "Sincronizado con WooCommerce y los plugins activos (%1$d nuevos, %2$d tipos actualizados)."
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:102
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:151
+msgid "Order notes"
+msgstr "Notas del pedido"
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:103
+msgid "Notes about your order, e.g. special notes for delivery."
+msgstr "Notas sobre tu pedido, por ejemplo, indicaciones especiales para la entrega."
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:125
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:139
+msgid "First name"
+msgstr "Nombre"
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:126
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:140
+msgid "Last name"
+msgstr "Apellido"
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:127
+msgid "Company name"
+msgstr "Nombre de la empresa"
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:128
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:142
+msgid "Country / Region"
+msgstr "País / Región"
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:129
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:143
+msgid "Street address"
+msgstr "Dirección"
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:130
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:144
+msgid "Apartment, suite, etc."
+msgstr "Departamento, oficina, etc."
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:131
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:145
+msgid "State / Region"
+msgstr "Región"
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:132
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:146
+msgid "Town / City"
+msgstr "Comuna / Ciudad"
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:133
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:147
+msgid "Postcode / ZIP"
+msgstr "Código postal"
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:135
+msgid "Email address"
+msgstr "Correo electrónico"
+
+#: synantix-checkout-fields/includes/class-ccwc-defaults.php:141
+msgid "Company"
+msgstr "Empresa"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:67
+msgid "Something went wrong while saving. Please try again."
+msgstr "Algo salió mal al guardar. Inténtalo de nuevo."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:165
+msgid "Changes saved and published to your checkout."
+msgstr "Cambios guardados y publicados en tu checkout."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:180
+msgid ""
+"Restore every section to the default WooCommerce fields? All custom fields "
+"will be removed."
+msgstr "¿Restaurar todas las secciones a los campos predeterminados de WooCommerce? Se eliminarán todos los campos personalizados."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:181
+msgid ""
+"Restore the default WooCommerce fields for this section? Custom fields in "
+"this section will be removed."
+msgstr "¿Restaurar los campos predeterminados de WooCommerce en esta sección? Se eliminarán los campos personalizados de esta sección."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:214
+#: synantix-checkout-fields/assets/js/admin-studio.js:332
+msgid "Pro"
+msgstr "Pro"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:218
+msgid "Unsaved changes"
+msgstr "Cambios sin guardar"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:219
+msgid "Published"
+msgstr "Publicado"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:227
+msgid "Manage WooCommerce checkout fields and rules"
+msgstr "Administra los campos y reglas del checkout de WooCommerce"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:232
+msgid "Show or hide the quick start guide"
+msgstr "Mostrar u ocultar la guía de inicio rápido"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:233
+msgid "Quick guide"
+msgstr "Guía rápida"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:236
+msgid "Preview"
+msgstr "Vista previa"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:238
+msgid "View checkout"
+msgstr "Ver checkout"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:240
+msgid "Saving…"
+msgstr "Guardando…"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:240
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:252
+msgid "New to editing your checkout? Get started in 4 steps"
+msgstr "¿Es primera vez que editas tu checkout? Empieza en 4 pasos"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:253
+msgid "Hide guide"
+msgstr "Ocultar guía"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:257
+msgid "1. Pick what to edit"
+msgstr "1. Elige qué editar"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:258
+msgid ""
+"Use the tabs below to switch between Billing (customer details), Shipping "
+"and Order notes."
+msgstr "Usa las pestañas de abajo para cambiar entre Facturación (datos del cliente), Envío y Notas del pedido."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:261
+msgid "2. Reorder and set widths"
+msgstr "2. Ordena y define anchos"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:262
+msgid ""
+"Drag a field by its ⠿ handle to reorder it. Use \"50% L\" and \"50% R\" to "
+"place two fields on the same row."
+msgstr "Arrastra un campo por su asa ⠿ para reordenarlo. Usa \"50% I\" y \"50% D\" para poner dos campos en la misma fila."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:265
+msgid "3. Enable, hide or edit"
+msgstr "3. Activa, oculta o edita"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:266
+msgid ""
+"Turn off the \"Active\" switch to hide a field you don't need, or click "
+"\"Edit\" to change its text and rules."
+msgstr "Apaga el interruptor \"Activo\" para ocultar un campo que no necesites, o haz clic en \"Editar\" para cambiar su texto y reglas."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:269
+msgid "4. Save and test"
+msgstr "4. Guarda y prueba"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:270
+msgid ""
+"Click \"Save changes\" at the top, then follow the checklist in the Help tab "
+"to test your store."
+msgstr "Haz clic en \"Guardar cambios\" arriba y luego sigue la lista de verificación de la pestaña Ayuda para probar tu tienda."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:282
+msgid "Notice: your checkout page uses the WooCommerce Checkout block."
+msgstr "Aviso: tu página de checkout usa el bloque Checkout de WooCommerce."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:283
+msgid ""
+"To display custom fields and conditional rules, use the classic checkout "
+"(the [woocommerce_checkout] shortcode) or your theme's classic checkout "
+"template."
+msgstr "Para mostrar campos personalizados y reglas condicionales, usa el checkout clásico (el shortcode [woocommerce_checkout]) o la plantilla de checkout clásico de tu tema."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:310
+msgid "Custom sections"
+msgstr "Secciones personalizadas"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:316
+msgid "Templates"
+msgstr "Plantillas"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:321
+msgid "Help"
+msgstr "Ayuda"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:326
+msgid "Import / Export"
+msgstr "Importar / Exportar"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:332
+msgid "Pro license"
+msgstr "Licencia Pro"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:364
+msgid "No fields match your filter."
+msgstr "Ningún campo coincide con tu filtro."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:365
+msgid "+ Add a field"
+msgstr "+ Agregar un campo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:380
+msgid "Drag to reorder"
+msgstr "Arrastra para reordenar"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:386
+msgid "WooCommerce core"
+msgstr "Núcleo de WooCommerce"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:387
+msgid ""
+"Used by WooCommerce and courier/shipping plugins to create shipping labels"
+msgstr "Lo usan WooCommerce y los plugins de transporte/envío para crear etiquetas de envío"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:387
+msgid "Needed for shipping"
+msgstr "Necesario para el envío"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:388
+msgid "Conditional"
+msgstr "Condicional"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:394
+msgid "Width on the checkout (50% left / 50% right / 100% full width)"
+msgstr "Ancho en el checkout (50% izquierda / 50% derecha / 100% ancho completo)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:395
+msgid "50% L"
+msgstr "50% I"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:396
+msgid "50% R"
+msgstr "50% D"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:400
+msgid "Required to place an order"
+msgstr "Obligatorio para realizar el pedido"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:402
+msgid "Required"
+msgstr "Obligatorio"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:405
+msgid "Show or hide this field on the checkout"
+msgstr "Mostrar u ocultar este campo en el checkout"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:407
+msgid "Active"
+msgstr "Activo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:410
+msgid "Edit field settings"
+msgstr "Editar ajustes del campo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:410
+msgid "Edit"
+msgstr "Editar"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:411
+msgid "Duplicate field"
+msgstr "Duplicar campo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:411
+msgid "Duplicate"
+msgstr "Duplicar"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:413
+msgid "Delete field"
+msgstr "Eliminar campo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:413
+msgid "Delete"
+msgstr "Eliminar"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:428
+msgid "Search fields by label or key…"
+msgstr "Buscar campos por etiqueta o clave…"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:428
+msgid "Search fields"
+msgstr "Buscar campos"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:431
+msgid "Filter fields"
+msgstr "Filtrar campos"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:432
+msgid "All fields"
+msgstr "Todos los campos"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:433
+msgid "Active only"
+msgstr "Solo activos"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:434
+msgid "Custom only"
+msgstr "Solo personalizados"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:437
+msgid ""
+"Detect new fields added by WooCommerce or other plugins (such as courier "
+"plugins) without removing yours"
+msgstr "Detecta campos nuevos agregados por WooCommerce u otros plugins (como los de transporte) sin eliminar los tuyos"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:437
+msgid "Sync with WooCommerce"
+msgstr "Sincronizar con WooCommerce"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:438
+msgid "Restore defaults"
+msgstr "Restaurar valores predeterminados"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:440
+msgid "+ Add field"
+msgstr "+ Agregar campo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:456
+msgid "There are no active fields in this section."
+msgstr "No hay campos activos en esta sección."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:468
+msgid "Section heading"
+msgstr "Título de sección"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:475
+msgid "Information block"
+msgstr "Bloque de información"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:485
+msgid "Select…"
+msgstr "Selecciona…"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:490
+#: synantix-checkout-fields/assets/js/admin-studio.js:1007
+msgid "Option 1"
+msgstr "Opción 1"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:490
+#: synantix-checkout-fields/assets/js/admin-studio.js:1008
+msgid "Option 2"
+msgstr "Opción 2"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:502
+msgid "Click to edit"
+msgstr "Haz clic para editar"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:513
+msgid "Live preview"
+msgstr "Vista previa en vivo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:514
+msgid "Click any field to edit it"
+msgstr "Haz clic en cualquier campo para editarlo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:535
+msgid ""
+"Custom sections are provided by Synantix Checkout Fields Pro. Activate your Pro "
+"license to use them."
+msgstr "Las secciones personalizadas las ofrece Synantix Checkout Fields Pro. Activa tu licencia Pro para usarlas."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:541
+msgid "Templates and quick setups"
+msgstr "Plantillas y configuraciones rápidas"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:546
+msgid "Minimal checkout"
+msgstr "Checkout mínimo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:547
+msgid ""
+"Hides secondary billing fields (company, address line 2 and postcode) so "
+"customers can check out faster."
+msgstr "Oculta los campos secundarios de facturación (empresa, dirección línea 2 y código postal) para que los clientes compren más rápido."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:549
+msgid "Apply template"
+msgstr "Aplicar plantilla"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:564
+msgid "Help and testing checklist"
+msgstr "Ayuda y lista de verificación de pruebas"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:566
+msgid "Open checkout"
+msgstr "Abrir checkout"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:567
+msgid "View orders"
+msgstr "Ver pedidos"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:572
+msgid "How to check that everything works"
+msgstr "Cómo comprobar que todo funciona"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:574
+msgid ""
+"Save your changes using the button at the top right. The status indicator "
+"should read \"Published\"."
+msgstr "Guarda tus cambios con el botón de arriba a la derecha. El indicador debería decir \"Publicado\"."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:575
+msgid "Add any product to the cart and go to your checkout page."
+msgstr "Agrega cualquier producto al carrito y ve a tu página de checkout."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:576
+msgid ""
+"Confirm that hidden fields no longer appear and that the field order and "
+"widths (50% / 100%) look right."
+msgstr "Confirma que los campos ocultos ya no aparecen y que el orden y los anchos (50% / 100%) se ven bien."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:577
+msgid ""
+"Leave a required field empty and try to place the order to confirm that the "
+"error message appears."
+msgstr "Deja un campo obligatorio vacío e intenta realizar el pedido para confirmar que aparece el mensaje de error."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:578
+msgid ""
+"Place a test order and check under WooCommerce > Orders that the values were "
+"saved in the \"Additional fields (Checkout Fields)\" box."
+msgstr "Realiza un pedido de prueba y revisa en WooCommerce > Pedidos que los valores se guardaron en el cuadro \"Campos adicionales (Checkout Fields)\"."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:582
+msgid "Frequently asked questions"
+msgstr "Preguntas frecuentes"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:584
+msgid "Will turning off a core field (e.g. Postcode) break WooCommerce?"
+msgstr "¿Desactivar un campo base (por ejemplo, Código postal) rompe WooCommerce?"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:585
+msgid ""
+"No. The \"Active\" switch simply hides the field and stops requiring it at "
+"checkout. You can turn it back on at any time."
+msgstr "No. El interruptor \"Activo\" solo oculta el campo y deja de exigirlo en el checkout. Puedes volver a activarlo cuando quieras."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:586
+msgid "How do I place two fields side by side?"
+msgstr "¿Cómo pongo dos campos lado a lado?"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:587
+msgid ""
+"Set the first field to \"50% L\" (left) and the field right after it to "
+"\"50% R\" (right)."
+msgstr "Define el primer campo como \"50% I\" (izquierda) y el campo siguiente como \"50% D\" (derecha)."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:588
+msgid "What is the \"Field key (meta key)\"?"
+msgstr "¿Qué es la \"Clave del campo (meta key)\"?"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:589
+msgid ""
+"It is the unique identifier stored with the order (no spaces, e.g. "
+"billing_vat_number). If you are not sure, keep the key that is generated "
+"automatically."
+msgstr "Es el identificador único que se guarda con el pedido (sin espacios, por ejemplo billing_vat_number). Si no estás seguro, deja la clave que se genera automáticamente."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:600
+msgid "Export / import settings"
+msgstr "Exportar / importar ajustes"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:601
+msgid ""
+"Back up your current fields to a JSON file, for example to move your fields "
+"from a staging site to your live store."
+msgstr "Respalda tus campos actuales en un archivo JSON, por ejemplo para llevar tus campos de un sitio de pruebas a tu tienda real."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:603
+msgid "Download JSON backup"
+msgstr "Descargar respaldo JSON"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:604
+msgid "Import JSON file"
+msgstr "Importar archivo JSON"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:607
+msgid "Restore all sections to WooCommerce defaults"
+msgstr "Restaurar todas las secciones a los valores de WooCommerce"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:621
+msgid ""
+"Synantix Checkout Fields Pro is a separate add-on that extends this plugin with "
+"conditional logic, per-field fees, additional field types and custom "
+"checkout sections. Everything in this plugin keeps working without it."
+msgstr "Synantix Checkout Fields Pro es un complemento aparte que amplía este plugin con lógica condicional, cargos por campo, más tipos de campo y secciones personalizadas en el checkout. Todo lo de este plugin sigue funcionando sin él."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:622
+msgid "Learn more about Synantix Checkout Fields Pro"
+msgstr "Conoce más sobre Synantix Checkout Fields Pro"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:630
+msgid "General"
+msgstr "General"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:631
+msgid "Layout and orders"
+msgstr "Diseño y pedidos"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:632
+msgid "Validation"
+msgstr "Validación"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:635
+msgid "Conditions"
+msgstr "Condiciones"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:638
+msgid "Fee / price"
+msgstr "Cargo / precio"
+
+#. translators: %s: field type identifier registered by another plugin.
+#: synantix-checkout-fields/assets/js/admin-studio.js:665
+#, javascript-format
+msgid "%s (external plugin)"
+msgstr "%s (plugin externo)"
+
+#. translators: %s: field type name.
+#: synantix-checkout-fields/assets/js/admin-studio.js:673
+#, javascript-format
+msgid "%s (Pro)"
+msgstr "%s (Pro)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:685
+msgid "Tip:"
+msgstr "Consejo:"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:686
+msgid ""
+"The label is what customers see at checkout. When you are done, click "
+"\"Apply to field\" and then \"Save changes\"."
+msgstr "La etiqueta es lo que ven los clientes en el checkout. Cuando termines, haz clic en \"Aplicar al campo\" y luego en \"Guardar cambios\"."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:690
+msgid "Label"
+msgstr "Etiqueta"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:691
+msgid "e.g. VAT number or Company name"
+msgstr "p. ej., RUT o Nombre de la empresa"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:694
+msgid "Field key (meta key)"
+msgstr "Clave del campo (meta key)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:697
+msgid "Core WooCommerce field: you can hide or rename it, but not delete it."
+msgstr "Campo base de WooCommerce: puedes ocultarlo o renombrarlo, pero no eliminarlo."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:698
+msgid "Unique identifier saved with the order (no spaces)."
+msgstr "Identificador único que se guarda con el pedido (sin espacios)."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:702
+msgid "Field type"
+msgstr "Tipo de campo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:706
+msgid ""
+"This field type is controlled by WooCommerce or by a shipping plugin (for "
+"example, a region or city selector)."
+msgstr "Este tipo de campo lo controla WooCommerce o un plugin de envío (por ejemplo, un selector de región o comuna)."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:710
+msgid ""
+"This field type requires Synantix Checkout Fields Pro and will not be shown at "
+"checkout without it."
+msgstr "Este tipo de campo requiere Synantix Checkout Fields Pro y no se mostrará en el checkout sin él."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:716
+msgid "HTML content / information text"
+msgstr "Contenido HTML / texto informativo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:723
+msgid "Placeholder (example text)"
+msgstr "Marcador de posición (texto de ejemplo)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:724
+msgid "e.g. GB123456789"
+msgstr "p. ej., 12.345.678-9"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:727
+msgid "Default value"
+msgstr "Valor predeterminado"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:735
+msgid "Help text (shown below the field)"
+msgstr "Texto de ayuda (se muestra bajo el campo)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:736
+msgid "e.g. Enter your VAT number without spaces"
+msgstr "p. ej., Ingresa tu RUT sin puntos"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:741
+msgid "Choices"
+msgstr "Opciones"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:745
+msgid "Internal value (e.g. invoice)"
+msgstr "Valor interno (p. ej., factura)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:745
+msgid "Internal value"
+msgstr "Valor interno"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:746
+msgid "Text shown to customers"
+msgstr "Texto que ven los clientes"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:746
+msgid "Choice label"
+msgstr "Etiqueta de la opción"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:747
+msgid "Remove choice"
+msgstr "Quitar opción"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:750
+msgid "+ Add choice"
+msgstr "+ Agregar opción"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:755
+msgid "Column layout:"
+msgstr "Distribución en columnas:"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:756
+msgid ""
+"To place two fields side by side, set the first one to \"50% left column\" "
+"and the next one to \"50% right column\"."
+msgstr "Para poner dos campos lado a lado, define el primero como \"50% columna izquierda\" y el siguiente como \"50% columna derecha\"."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:759
+msgid "Width on the form"
+msgstr "Ancho en el formulario"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:761
+msgid "50% left column (form-row-first)"
+msgstr "50% columna izquierda (form-row-first)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:762
+msgid "50% right column (form-row-last)"
+msgstr "50% columna derecha (form-row-last)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:763
+msgid "100% full width (form-row-wide)"
+msgstr "100% ancho completo (form-row-wide)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:767
+msgid "Additional CSS classes (optional)"
+msgstr "Clases CSS adicionales (opcional)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:768
+msgid "e.g. my-custom-class"
+msgstr "p. ej., mi-clase-personalizada"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:771
+msgid "Where to show this value after purchase"
+msgstr "Dónde mostrar este valor después de la compra"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:773
+msgid "Show in the order details (WooCommerce admin)"
+msgstr "Mostrar en el detalle del pedido (administración de WooCommerce)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:774
+msgid "Include in order emails"
+msgstr "Incluir en los correos del pedido"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:775
+msgid "Show on the thank-you page and in My Account"
+msgstr "Mostrar en la página de agradecimiento y en Mi cuenta"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:781
+msgid "Validation rules:"
+msgstr "Reglas de validación:"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:782
+msgid ""
+"If a required field is hidden by a conditional rule, it will not block the "
+"customer from placing the order."
+msgstr "Si una regla condicional oculta un campo obligatorio, no impedirá que el cliente realice el pedido."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:785
+msgid "Required field"
+msgstr "Campo obligatorio"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:785
+msgid "(customers must fill it in to place the order)"
+msgstr "(los clientes deben completarlo para realizar el pedido)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:788
+msgid "Active field"
+msgstr "Campo activo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:788
+msgid "(visible at checkout)"
+msgstr "(visible en el checkout)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:795
+msgid "Minimum value"
+msgstr "Valor mínimo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:796
+msgid "Maximum value"
+msgstr "Valor máximo"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:807
+msgid "Conditional logic is provided by Synantix Checkout Fields Pro."
+msgstr "La lógica condicional la ofrece Synantix Checkout Fields Pro."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:813
+msgid "Field fees are provided by Synantix Checkout Fields Pro."
+msgstr "Los cargos por campo los ofrece Synantix Checkout Fields Pro."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:818
+#: synantix-checkout-fields/assets/js/admin-studio.js:1128
+msgid "New field"
+msgstr "Nuevo campo"
+
+#. translators: %s: field label or key.
+#: synantix-checkout-fields/assets/js/admin-studio.js:820
+#, javascript-format
+msgid "Edit: %s"
+msgstr "Editar: %s"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:827
+msgid "Close (Esc)"
+msgstr "Cerrar (Esc)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:827
+msgid "Close"
+msgstr "Cerrar"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:832
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:833
+msgid "Apply to field"
+msgstr "Aplicar al campo"
+
+#. translators: %s: label of the field being duplicated.
+#: synantix-checkout-fields/assets/js/admin-studio.js:1156
+#, javascript-format
+msgid "%s (copy)"
+msgstr "%s (copia)"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:1165
+msgid "Delete this custom field?"
+msgstr "¿Eliminar este campo personalizado?"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:1183
+msgid "The field key cannot be empty."
+msgstr "La clave del campo no puede estar vacía."
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:1202
+msgid "New choice"
+msgstr "Nueva opción"
+
+#: synantix-checkout-fields/assets/js/admin-studio.js:1244
+#, javascript-format
+msgid ""
+"Minimal template applied: %d field hidden. Remember to save your changes."
+msgid_plural ""
+"Minimal template applied: %d fields hidden. Remember to save your changes."
+msgstr[0] "Plantilla mínima aplicada: %d campo oculto. Recuerda guardar tus cambios."
+msgstr[1] "Plantilla mínima aplicada: %d campos ocultos. Recuerda guardar tus cambios."
+
+#. translators: %s: field label.
+#: synantix-checkout-fields/assets/js/admin-studio.js:1270
+#, javascript-format
+msgid ""
+"Heads up: \"%s\" is usually required by WooCommerce and courier plugins to "
+"create shipping labels."
+msgstr "Atención: \"%s\" suele ser obligatorio para WooCommerce y los plugins de transporte para crear etiquetas de envío."
+
